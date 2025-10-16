@@ -1,0 +1,97 @@
+body {
+  font-family: Georgia serif;
+  /*Las letras son casi iguales pero son más pequeñas y con menos espacio entre ellas*/
+  background-color: #f4f6f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flexbox;
+}
+
+header {
+  background-color: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+H1 {
+  margin: 0;
+}
+
+subtitulo {
+  font-style: italic;
+  color: #bbdefb;
+}
+
+/*Contenido principal*/
+main {
+  padding: 1rem 2rem;
+}
+
+h2 {
+  color: #1565c0;
+  border-bottom: 2px solid #1565c0;
+}
+
+/*Listas*/
+ul {
+  list-style-type: circle;
+  /*
+  Es para, en una lista, los puntos de la izquierda al enumerar
+  Puede ser cuadrados: square
+  Círculos: circle
+  Números: decimal
+  */
+  padding: 5px;
+}
+
+li {
+  margin: 0.5rem 0;
+}
+
+/*Pie de página*/
+footer {
+  text-align: center;
+  background-color: #e3f2fd;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.boton {
+  padding: 10px; /*Espacio alrededor*/
+  display: flex; /*flebox*/
+  justify-content: center; /*Centra horizontal*/
+  align-items: center; /*Centra vertical*/
+}
+
+button {
+  background-color: #2e7cd4; /*Fondo*/
+  border-radius: 10px; /*Redondear esquinas*/
+  color: white; /*Color texto*/
+  padding: 10px 20px; /*Espaciado interno: */
+  cursor: pointer; /*Cursor se transforma en mano al pasar*/
+  transition: all 0.2s ease; /*Animación suave*/
+}
+
+/*Al pasar el mouse encima*/
+button:hover {
+  background-color: #1565c0; /*Cambia color fondo*/
+  transform: scale(1); /*Crece*/
+}
+
+/*Al dar click*/
+button:active {
+  background-color: #e3f2fd;
+  color: #333;
+  transform: scale(0.9); /*Encoje al pulsar*/
+}
+
+.tarjeta {
+  border: 1px solid #0d47a1;
+  /*solid es el tipo de borde, puede ser solid, dashed, etc*/
+  padding: 10px 20px;
+  box-shadow: 3px 3px 10px #333; /*Sombra suave*/
+  /* box-shadow: X Y radioSombra color;*/
+  display: inline-block;
+}
